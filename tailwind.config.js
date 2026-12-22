@@ -1,0 +1,1 @@
+export default { content: ['./index.html', './src/**/*.jsx'], theme: { extend: { colors: { plum: '#12352f', rose: '#b4475a', mist: '#fbf7f4', blush: '#f6d9d3', gold: '#e9b257' }, fontFamily: { display: ['"Bodoni Moda"', 'serif'], sans: ['Manrope', 'sans-serif'] } } } };
