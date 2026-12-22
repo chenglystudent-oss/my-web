@@ -22,12 +22,12 @@ export function Shop() {
     <section className="mb-6 grid items-center gap-6 overflow-hidden rounded-3xl bg-plum p-8 text-white md:grid-cols-2 md:p-14">
       <div>
         <p className="font-display text-5xl leading-tight md:text-6xl">Wear something that feels like you</p>
-        <p className="my-5 max-w-sm text-blush">Perfumes, cosmetics and accessories for everyday moments and special ones.</p>
+        <p className="my-5 max-w-sm text-blush">Perfumes, cosmetics, accessories, and recipe kits for everyday moments and special ones.</p>
         <a href="#products" className="inline-block rounded-full bg-gold px-8 py-3 font-extrabold text-plum">Shop the collection</a>
       </div>
       <div aria-hidden="true" className="flex h-64 items-end justify-center gap-6 rounded-t-full bg-blush pb-10"><Art category="Cosmetics" /><div className="scale-125"><Art category="Perfumes" /></div><div className="hidden scale-75 sm:block"><Art category="Accessories" /></div></div>
     </section>
-    <div className="mb-10 grid gap-3 sm:grid-cols-3">
+    <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
       {Object.keys(looks).map(name => <button key={name} aria-pressed={filter.category === name} onClick={() => setFilter({ ...filter, category: filter.category === name ? '' : name })}
         className={`rounded-2xl p-6 text-left font-display text-2xl ${looks[name]} ${filter.category === name ? 'ring-4 ring-plum' : ''}`}>{name}</button>)}
     </div>
